@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2115082086776213685",
+    "created_at": "2026-10-27T14:54:14.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T15:54:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115094728320643162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1931371678174453761",
+          "start": 0,
+          "username": "yiyu1005_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115094728320643162",
+    "in_reply_to_user_id": "1931371678174453761",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115082086776213685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yiyu1005_ 不可以哇😭"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2115082086776213685].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2115082086776213685",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2115082086776213685"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2115082086776213685",
+        "created_at": "2026-10-27T14:54:14.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:54:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115094728320643162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1931371678174453761",
+              "start": 0,
+              "username": "yiyu1005_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115094728320643162",
+        "in_reply_to_user_id": "1931371678174453761",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115082086776213685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yiyu1005_ 不可以哇😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2115094728320643162",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112957496503803904/p4NLYqu8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 265,
+          "like_count": 18020,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 952
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-07T15:24:44.000Z",
+        "description": "mtf🏳️‍⚧️|infj|小透明|精神稳定(?)|🍥2025.10| 温顺好接触喵🌟|生产日期2007|ip广州\n邪恶版本@BadRain1005",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 62,
+                "username": "BadRain1005"
+              }
+            ]
+          }
+        },
+        "id": "1931371678174453761",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2114598018137862354",
+        "name": "忆雨丷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1931371678174453761/1791754845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115003071646625792/5AdekgYO_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 190,
+          "like_count": 1120,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 597
+        },
+        "url": "",
+        "username": "yiyu1005_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

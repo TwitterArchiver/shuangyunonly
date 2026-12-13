@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120840851710787585"
+      ]
+    },
+    "author_id": "1690146503158108163",
+    "conversation_id": "2120840867435188596",
+    "created_at": "2026-11-12T11:27:20.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T12:27:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120840867435188596"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "分析你的推特互动圈，找出最活跃的互动用户",
+          "display_url": "circle.catsuki.cc/zh",
+          "end": 23,
+          "expanded_url": "https://circle.catsuki.cc/zh",
+          "start": 0,
+          "status": 200,
+          "title": "推特互动圈生成器 — NekoCircle",
+          "unwound_url": "https://circle.catsuki.cc/zh",
+          "url": "https://t.co/oIGeprDaCs"
+        },
+        {
+          "display_url": "pic.x.com/MwBSB0W0QP",
+          "end": 47,
+          "expanded_url": "https://x.com/shuangyunonly/status/2120840867435188596/photo/1",
+          "media_key": "3_2120840851710787585",
+          "start": 24,
+          "url": "https://t.co/MwBSB0W0QP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120840867435188596",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2120840851710787585"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/oIGeprDaCs https://t.co/MwBSB0W0QP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3048,
+        "media_key": "3_2120840851710787585",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW69hJdbwAERa3T.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120840851710787585"
+          ]
+        },
+        "author_id": "1690146503158108163",
+        "conversation_id": "2120840867435188596",
+        "created_at": "2026-11-12T11:27:20.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:27:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120840867435188596"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "分析你的推特互动圈，找出最活跃的互动用户",
+              "display_url": "circle.catsuki.cc/zh",
+              "end": 23,
+              "expanded_url": "https://circle.catsuki.cc/zh",
+              "start": 0,
+              "status": 200,
+              "title": "推特互动圈生成器 — NekoCircle",
+              "unwound_url": "https://circle.catsuki.cc/zh",
+              "url": "https://t.co/oIGeprDaCs"
+            },
+            {
+              "display_url": "pic.x.com/MwBSB0W0QP",
+              "end": 47,
+              "expanded_url": "https://x.com/shuangyunonly/status/2120840867435188596/photo/1",
+              "media_key": "3_2120840851710787585",
+              "start": 24,
+              "url": "https://t.co/MwBSB0W0QP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120840867435188596",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120840851710787585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/oIGeprDaCs https://t.co/MwBSB0W0QP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2120840867435188596",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120751511160655872/3rrUyGz-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 264,
+          "like_count": 18552,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 999
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

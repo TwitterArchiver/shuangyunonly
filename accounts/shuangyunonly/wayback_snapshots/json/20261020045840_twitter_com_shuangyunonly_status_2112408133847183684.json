@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2112399852059668963",
+    "created_at": "2026-10-20T04:58:40.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T05:58:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112408133847183684"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1545801302617116672",
+          "start": 0,
+          "username": "Minecraftxfj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112408133847183684",
+    "in_reply_to_user_id": "1545801302617116672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112399852059668963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minecraftxfj 恭喜喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2112399845067796480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDAd5TbMAAg6NV.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2112399852059668963",
+        "created_at": "2026-10-20T04:58:40.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:58:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112408133847183684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1545801302617116672",
+              "start": 0,
+              "username": "Minecraftxfj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112408133847183684",
+        "in_reply_to_user_id": "1545801302617116672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112399852059668963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minecraftxfj 恭喜喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112399845067796480"
+          ]
+        },
+        "author_id": "1545801302617116672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2112399852059668963",
+        "created_at": "2026-10-20T04:25:45.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112399852059668963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3UQxexZCFL",
+              "end": 170,
+              "expanded_url": "https://x.com/Minecraftxfj/status/2112399852059668963/photo/1",
+              "media_key": "3_2112399845067796480",
+              "start": 147,
+              "url": "https://t.co/3UQxexZCFL"
+            },
+            {
+              "display_url": "x.com/Minecraftxfj/s…",
+              "end": 194,
+              "expanded_url": "https://twitter.com/Minecraftxfj/status/2112212183991914514",
+              "start": 171,
+              "url": "https://t.co/99iOdbluKp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112399852059668963",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112399845067796480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "轰轰烈烈的 2k fo 抽奖开始啦！！！\n\n奖品：傻fufu一个、米家液晶小黑板一个、国补一盒、钥匙扣三个（具体样式我会视奸你的主页来选择的）、小米巨能写五盒、疯狂星期四一个\n（即本次应有12人中奖）\n\n实物奖品包邮到火星，住白令海峡里都能给你送过去，且均可折现，但不支持任何加密货币结算方式\n\n参与需要关注、转帖、点赞、评论，10月25日（即本周日）00：00开奖，中奖者请在三天内联系我，逾期不候\n\nps.说说你对我的第一印象或看法什么的，可能会有神秘奖品掉落（？）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 218,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112212183991914514",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "轰轰烈烈的 2k fo 抽奖开始啦！！！\n\n奖品：傻fufu一个、米家液晶小黑板一个、国补一盒、钥匙扣三个（具体样式我会视奸你的主页来选择的）、小米巨能写五盒、疯狂星期四一个\n（即本次应有12人中奖）\n\n实物奖品包邮到火星，住白令海峡里都能给你送过去，且均可折现，但不支持任何加密货币结算方式 https://t.co/3UQxexZCFL https://t.co/99iOdbluKp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2112408133847183684",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100363968003084288/rWs_isY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 262,
+          "like_count": 17813,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 938
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T16:05:40.000Z",
+        "description": "✨星海幽暗，孤寂无垠，直到有人点燃了自我，宇宙才拥有最初的光✨\nMtF🏳️‍⚧️🍥｜嵌入式｜DIY｜数码科技｜二次元\n建议阅读置顶文章查看我的使用方法❤️\n❗️@kasuganomiku 里里里里里！\n😗商务 v：sakurasnow-miku（注明来意）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 80,
+                "username": "kasuganomiku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sakurasnow.cn",
+                "end": 23,
+                "expanded_url": "https://sakurasnow.cn",
+                "start": 0,
+                "url": "https://t.co/MuOuTD8JAe"
+              }
+            ]
+          }
+        },
+        "id": "1545801302617116672",
+        "is_identity_verified": true,
+        "location": "Inner Mongolia,P.R.China",
+        "most_recent_tweet_id": "2112405343343149466",
+        "name": "夜桜侵雪～🫪",
+        "pinned_tweet_id": "2109348178613174444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545801302617116672/1791741841",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995204955968557056/XnPwmQB3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2007,
+          "following_count": 1759,
+          "like_count": 6068,
+          "listed_count": 2,
+          "media_count": 1060,
+          "tweet_count": 8713
+        },
+        "url": "https://t.co/MuOuTD8JAe",
+        "username": "Minecraftxfj",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

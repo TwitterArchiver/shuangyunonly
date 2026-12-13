@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2112412773745607107",
+    "created_at": "2026-10-20T05:17:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T06:17:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112412773745607107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2066361965933699072",
+          "start": 3,
+          "username": "66xiangjiao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112412773745607107",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112110844977045531",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @66xiangjiao: 突然想到个逆天难绷的\n其实佛教也是字母圈\n佛祖是他们的Dom，只不过他们这个圈子里Dom定下来的规矩十分符合大家观念中的道德标准，要小狗只能吃素，要小狗不准和别人做\n并且还喜欢让小狗去重复语录\n也就是说，“你与我佛有缘”和“你好啊小狗要来当我的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2112412773745607107",
+        "created_at": "2026-10-20T05:17:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112412773745607107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2066361965933699072",
+              "start": 3,
+              "username": "66xiangjiao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112412773745607107",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112110844977045531",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @66xiangjiao: 突然想到个逆天难绷的\n其实佛教也是字母圈\n佛祖是他们的Dom，只不过他们这个圈子里Dom定下来的规矩十分符合大家观念中的道德标准，要小狗只能吃素，要小狗不准和别人做\n并且还喜欢让小狗去重复语录\n也就是说，“你与我佛有缘”和“你好啊小狗要来当我的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2066361965933699072",
+        "conversation_id": "2112110844977045531",
+        "created_at": "2026-10-19T09:17:21.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:17:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112110844977045531"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112110844977045531",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 29120,
+          "like_count": 457,
+          "quote_count": 10,
+          "reply_count": 62,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "突然想到个逆天难绷的\n其实佛教也是字母圈\n佛祖是他们的Dom，只不过他们这个圈子里Dom定下来的规矩十分符合大家观念中的道德标准，要小狗只能吃素，要小狗不准和别人做\n并且还喜欢让小狗去重复语录\n也就是说，“你与我佛有缘”和“你好啊小狗要来当我的sub吗”是一个意思😢\n对不起佛祖老人家请原谅我🙏🏻🙏🏻🙏🏻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2112412773745607107",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100363968003084288/rWs_isY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 263,
+          "like_count": 17823,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 940
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T03:29:40.000Z",
+        "description": "坐标湖北，是男生，年纪不大，长相超级显小，对绳和bdsm都有涉猎，是个温柔Sado（想成为一个好Dom），有相关知识也有实践，还在依旧不停学习知识中。\n平时发些低脂碎碎念和看法之类的。有需要或者想聊天可以私信，看到了会回。",
+        "id": "2066361965933699072",
+        "is_identity_verified": false,
+        "location": "永远都在",
+        "most_recent_tweet_id": "2112392127800057918",
+        "name": "香蕉🍌",
+        "pinned_tweet_id": "2111785670725575039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066361965933699072/1792296914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111672427013169152/Rvoy3cw8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 27,
+          "like_count": 53,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "66xiangjiao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

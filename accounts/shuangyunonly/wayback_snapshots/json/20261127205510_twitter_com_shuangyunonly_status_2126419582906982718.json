@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2126419582906982718",
+    "created_at": "2026-11-27T20:55:10.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T21:55:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126419582906982718"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2074313344916578304",
+          "start": 3,
+          "username": "Konizazadesu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126419582906982718",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126324885316354088",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Konizazadesu: 呃…哎…\n总之，这里是新人zaza酱\n请多多关照喵～❤️\n哭…\n账号被封了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2126419582906982718",
+        "created_at": "2026-11-27T20:55:10.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T21:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126419582906982718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2074313344916578304",
+              "start": 3,
+              "username": "Konizazadesu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126419582906982718",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126324885316354088",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Konizazadesu: 呃…哎…\n总之，这里是新人zaza酱\n请多多关照喵～❤️\n哭…\n账号被封了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074313344916578304",
+        "conversation_id": "2126324885316354088",
+        "created_at": "2026-11-27T14:38:52.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:38:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126324885316354088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126324885316354088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 887,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "呃…哎…\n总之，这里是新人zaza酱\n请多多关照喵～❤️\n哭…\n账号被封了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2126419582906982718",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120751511160655872/3rrUyGz-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 263,
+          "like_count": 18949,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1031
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-07T02:04:47.000Z",
+        "description": "互关互fo|大号被封@konizaza|生产日期：20080932｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "konizaza"
+              }
+            ]
+          }
+        },
+        "id": "2074313344916578304",
+        "is_identity_verified": false,
+        "location": "江苏南京",
+        "most_recent_tweet_id": "2126360300832301143",
+        "name": "konizaza（二代寻回互fo中）",
+        "pinned_tweet_id": "2126324885316354088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074313344916578304/1783659353",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126342562076340224/igQV1nWg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 188,
+          "like_count": 337,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "Konizazadesu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

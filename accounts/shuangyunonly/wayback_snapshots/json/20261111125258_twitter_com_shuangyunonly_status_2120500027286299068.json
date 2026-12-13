@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2120469892986241133",
+    "created_at": "2026-11-11T12:52:58.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:52:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120500027286299068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2090098216331284480",
+          "start": 0,
+          "username": "linfrhsgs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120500027286299068",
+    "in_reply_to_user_id": "2090098216331284480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120469892986241133",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linfrhsgs 可能有点冷？"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15092,
+        "height": 1280,
+        "media_key": "13_2120469866608271360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120469866608271360/img/7-qJfDX4S5l-51nk.jpg",
+        "public_metrics": {
+          "view_count": 113
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120469866608271360/vid/avc1/320x568/HpOoOqNVZIAJi1yU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120469866608271360/vid/avc1/480x852/04FY5RPzYTuc__ic.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120469866608271360/vid/avc1/720x1280/royZeeECqP3xkxPd.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120469866608271360/pl/_VK5m6JU0h_n011O.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2120469892986241133",
+        "created_at": "2026-11-11T12:52:58.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:52:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120500027286299068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2090098216331284480",
+              "start": 0,
+              "username": "linfrhsgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120500027286299068",
+        "in_reply_to_user_id": "2090098216331284480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120469892986241133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linfrhsgs 可能有点冷？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120469866608271360"
+          ]
+        },
+        "author_id": "2090098216331284480",
+        "conversation_id": "2120469892986241133",
+        "created_at": "2026-11-11T10:53:13.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:53:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120469892986241133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rBN1yJJF1M",
+              "end": 41,
+              "expanded_url": "https://x.com/linfrhsgs/status/2120469892986241133/video/1",
+              "media_key": "13_2120469866608271360",
+              "start": 18,
+              "url": "https://t.co/rBN1yJJF1M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120469892986241133",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120469866608271360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 232,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "您为何在抖。我没招了，别生病好不。 https://t.co/rBN1yJJF1M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2120500027286299068",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112957496503803904/p4NLYqu8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 262,
+          "like_count": 18469,
+          "listed_count": 0,
+          "media_count": 154,
+          "tweet_count": 994
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:37.000Z",
+        "description": "",
+        "id": "2090098216331284480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120469892986241133",
+        "name": "lin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090099256841621504/R1DV9rNO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 14,
+          "like_count": 1543,
+          "listed_count": 0,
+          "media_count": 228,
+          "tweet_count": 435
+        },
+        "url": "",
+        "username": "linfrhsgs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

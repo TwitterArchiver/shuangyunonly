@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2122865570962141559",
+    "created_at": "2026-11-18T01:32:47.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T02:32:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122865570962141559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1585145286598483968",
+          "start": 3,
+          "username": "lianyiganyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122865570962141559",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 92
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122743048581091561",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lianyiganyu: 吃人血馒头的B站UP主“摩的司机徐师傅”：靠边缘群体猎奇吃人血馒头圈钱和圈流量，采访无尊重、有能力帮却视而不见…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2122865570962141559",
+        "created_at": "2026-11-18T01:32:47.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T02:32:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122865570962141559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1585145286598483968",
+              "start": 3,
+              "username": "lianyiganyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122865570962141559",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122743048581091561",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lianyiganyu: 吃人血馒头的B站UP主“摩的司机徐师傅”：靠边缘群体猎奇吃人血馒头圈钱和圈流量，采访无尊重、有能力帮却视而不见…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1585145286598483968",
+        "conversation_id": "2122743048581091561",
+        "created_at": "2026-11-17T17:25:56.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:25:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122743048581091561"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122743048581091561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "吃人血馒头的B站UP主“摩的司机徐师傅”：靠边缘群体猎奇吃人血馒头圈钱和圈流量，采访无尊重、有能力帮却视而不见\n\nB站百万粉UP主“摩的司机徐师傅”，以街头采访、人物纪录片风格起家，专挑三和大神、成瘾者、底层困顿者、极端人生故事，以及跨性别/性别认知障碍相关人群做内容。表面是“记录真实人生”，实际是把他人的苦难、身份挣扎和边缘处境当成流量机器，反复操作为付费充电视频和爆款选题。这就是典型的吃人血馒头。\n\n尤其在涉及跨性别女性群体的内容上，问题更突出。他多次以“采访”名义接触这类人群，选题高度猎奇：自幼性别认知障碍、从理工男到“大姐姐”、整脸割喉隆胸变性、去泰国做手术只为找爱情等。标题和剪辑刻意放大戏剧性、身体改造细节与社会冲突，把当事人的私人痛苦和身份困境包装成可消费的奇观。几乎每期敏感题材都走充电视频，意味着观众想看“猎奇”就得买票，边缘群体被当成观赏动物。以他为首的KOL借自残、跨性别、OD等话题炒作，污名化群体并牟利。这不是共情，是把别人的血和痛当成馒头蘸着流量吃。\n\n采访过程中，对被采访人缺乏基本尊重。他的问话风格生硬、打断、缺乏同理心，甚至带着调侃或猎奇的语气。对精神状态不稳定、生活陷入困境、或正在经历身份挣扎的人，这种“记者”姿态更像在挖素材而非倾听。他的语调和问题“跟村里人没区别”、问话逻辑不行，把本应被认真对待的个人故事变成了表演。当事人明明是在分享脆弱经历，他却优先考虑镜头效果和话题刺激度。\n\n更恶劣的是，很多被采访的当事人处境并不复杂，随手就能提供一点实际帮助——一份工作信息、一点医疗建议、一点生活费用支持、一次真正的资源对接，而不是只给“采访费”然后拍完就走。整体模式明显是：先把最惨、最奇、最能引发围观的故事挖出来做内容、做付费，流量和收入到手后，真正能帮的那部分却选择视而不见。保持“持续有素材可挖”的状态，比帮一个人脱离困境更重要。这不是记录，是围观式消费。\n\n自媒体可以记录社会，但不能把边缘人群的创伤、身份冲突和生活困顿变成可重复贩卖的商品。跨性别女性群体本身就面临高风险的心理健康、社会压力和身体改造争议，再被这种猎奇式采访放大、付费化，只会加重污名和二次伤害。徐师傅有粉丝量、有资源、有平台，完全可以在采访之外做真正的支持，或至少把内容做得更克制、更尊重。但他选择了流量优先。\n\n吃人血馒头的本质，就是把别人的不幸当成自己的生意。摩的司机徐师傅的内容模式，已经把这门生意做到了规模化。该被斥责的不是“记录真实”，而是把尊重和帮助都当成可有可无的装饰，把人当成素材。\n\n如果大家有自行分享故事的需求，自行发布个人自述视频，或联系吾同计划等公益组织，切不要再给这种恶劣的kol提供更多人血馒头的素材！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 13975,
+          "like_count": 395,
+          "quote_count": 10,
+          "reply_count": 18,
+          "retweet_count": 92
+        },
+        "reply_settings": "everyone",
+        "text": "吃人血馒头的B站UP主“摩的司机徐师傅”：靠边缘群体猎奇吃人血馒头圈钱和圈流量，采访无尊重、有能力帮却视而不见"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2122865570962141559",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120751511160655872/3rrUyGz-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 262,
+          "like_count": 18738,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 1015
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-26T05:44:48.000Z",
+        "description": "本号为多人操作账号｜自杀报警求助、救助合作、提供资源（如工作岗位、住处)，申请成为危机干预志愿者（需要相关专业或经历，若无，可先看《助人技术》等书籍），可直接私信本号，或私信小组telegram账号https://t.co/qgwRSeN56m｜小组telegram频道https://t.co/BKQPZ0tsSi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/lianyiganyu",
+                "end": 122,
+                "expanded_url": "http://t.me/lianyiganyu",
+                "start": 99,
+                "url": "https://t.co/qgwRSeN56m"
+              },
+              {
+                "display_url": "t.me/lianyixiaozu",
+                "end": 158,
+                "expanded_url": "https://t.me/lianyixiaozu",
+                "start": 135,
+                "url": "https://t.co/BKQPZ0tsSi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zhuanlan.zhihu.com/p/12543045359?…",
+                "end": 23,
+                "expanded_url": "https://zhuanlan.zhihu.com/p/12543045359?utm_psn=1855828674772881408",
+                "start": 0,
+                "url": "https://t.co/zkUVQf7Yqi"
+              }
+            ]
+          }
+        },
+        "id": "1585145286598483968",
+        "is_identity_verified": true,
+        "location": "武汉",
+        "most_recent_tweet_id": "2122743048581091561",
+        "name": "涟漪危机干预小组",
+        "pinned_tweet_id": "1883892557207470495",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1732688890908307456/9XC7jh08_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4586,
+          "following_count": 6,
+          "like_count": 90,
+          "listed_count": 6,
+          "media_count": 38,
+          "tweet_count": 329
+        },
+        "url": "https://t.co/zkUVQf7Yqi",
+        "username": "lianyiganyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

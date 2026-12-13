@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108660570484613122",
+        "3_2108660574683099136",
+        "3_2108660578717958144",
+        "3_2108660582979457024"
+      ],
+      "media_source_tweet_id": [
+        "2108660587018481791",
+        "2108660587018481791",
+        "2108660587018481791",
+        "2108660587018481791"
+      ]
+    },
+    "author_id": "1690146503158108163",
+    "conversation_id": "2108745477047136297",
+    "created_at": "2026-10-10T02:24:34.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T03:24:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108745477047136297"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 17,
+          "tag": "足立レイ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1033640415897894912",
+          "start": 3,
+          "username": "MEIDAY_mise"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EZmaCy4AZr",
+          "end": 46,
+          "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+          "media_key": "3_2108660570484613122",
+          "start": 23,
+          "url": "https://t.co/EZmaCy4AZr"
+        },
+        {
+          "display_url": "pic.x.com/EZmaCy4AZr",
+          "end": 46,
+          "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+          "media_key": "3_2108660574683099136",
+          "start": 23,
+          "url": "https://t.co/EZmaCy4AZr"
+        },
+        {
+          "display_url": "pic.x.com/EZmaCy4AZr",
+          "end": 46,
+          "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+          "media_key": "3_2108660578717958144",
+          "start": 23,
+          "url": "https://t.co/EZmaCy4AZr"
+        },
+        {
+          "display_url": "pic.x.com/EZmaCy4AZr",
+          "end": 46,
+          "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+          "media_key": "3_2108660582979457024",
+          "start": 23,
+          "url": "https://t.co/EZmaCy4AZr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108745477047136297",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2108660570484613122"
+      },
+      {
+        "media_key": "3_2108660574683099136"
+      },
+      {
+        "media_key": "3_2108660578717958144"
+      },
+      {
+        "media_key": "3_2108660582979457024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 261
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108660587018481791",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MEIDAY_mise: #足立レイ https://t.co/EZmaCy4AZr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1400,
+        "media_key": "3_2108660570484613122",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUN3nd-boAIUSRk.jpg",
+        "width": 606
+      },
+      {
+        "height": 1400,
+        "media_key": "3_2108660574683099136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUN3ntnbcAAjJ7C.jpg",
+        "width": 607
+      },
+      {
+        "height": 1400,
+        "media_key": "3_2108660578717958144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUN3n8pagAAvh3a.jpg",
+        "width": 604
+      },
+      {
+        "height": 1400,
+        "media_key": "3_2108660582979457024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUN3oMhb0AAifMI.jpg",
+        "width": 604
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108660570484613122",
+            "3_2108660574683099136",
+            "3_2108660578717958144",
+            "3_2108660582979457024"
+          ],
+          "media_source_tweet_id": [
+            "2108660587018481791",
+            "2108660587018481791",
+            "2108660587018481791",
+            "2108660587018481791"
+          ]
+        },
+        "author_id": "1690146503158108163",
+        "conversation_id": "2108745477047136297",
+        "created_at": "2026-10-10T02:24:34.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T03:24:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108745477047136297"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "足立レイ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1033640415897894912",
+              "start": 3,
+              "username": "MEIDAY_mise"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 46,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660570484613122",
+              "start": 23,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 46,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660574683099136",
+              "start": 23,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 46,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660578717958144",
+              "start": 23,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 46,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660582979457024",
+              "start": 23,
+              "url": "https://t.co/EZmaCy4AZr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108745477047136297",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108660570484613122"
+          },
+          {
+            "media_key": "3_2108660574683099136"
+          },
+          {
+            "media_key": "3_2108660578717958144"
+          },
+          {
+            "media_key": "3_2108660582979457024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 261
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108660587018481791",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MEIDAY_mise: #足立レイ https://t.co/EZmaCy4AZr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108660570484613122",
+            "3_2108660574683099136",
+            "3_2108660578717958144",
+            "3_2108660582979457024"
+          ]
+        },
+        "author_id": "1033640415897894912",
+        "conversation_id": "2108660587018481791",
+        "created_at": "2026-10-09T20:47:15.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T21:47:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108660587018481791"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "足立レイ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 29,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660570484613122",
+              "start": 6,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 29,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660574683099136",
+              "start": 6,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 29,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660578717958144",
+              "start": 6,
+              "url": "https://t.co/EZmaCy4AZr"
+            },
+            {
+              "display_url": "pic.x.com/EZmaCy4AZr",
+              "end": 29,
+              "expanded_url": "https://x.com/MEIDAY_mise/status/2108660587018481791/photo/1",
+              "media_key": "3_2108660582979457024",
+              "start": 6,
+              "url": "https://t.co/EZmaCy4AZr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108660587018481791",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108660570484613122"
+          },
+          {
+            "media_key": "3_2108660574683099136"
+          },
+          {
+            "media_key": "3_2108660578717958144"
+          },
+          {
+            "media_key": "3_2108660582979457024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 109,
+          "impression_count": 7649,
+          "like_count": 1412,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 261
+        },
+        "reply_settings": "everyone",
+        "text": "#足立レイ https://t.co/EZmaCy4AZr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2108745477047136297",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100363968003084288/rWs_isY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 259,
+          "like_count": 17289,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 884
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-26T09:00:54.000Z",
+        "description": "Do not repost my art/AI🚫",
+        "id": "1033640415897894912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108660587018481791",
+        "name": "mEi",
+        "pinned_tweet_id": "1998771754576347322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1033640415897894912/1726766998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1792732829102776320/Yuzhasdj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3765,
+          "following_count": 22,
+          "like_count": 861,
+          "listed_count": 19,
+          "media_count": 183,
+          "tweet_count": 778
+        },
+        "url": "",
+        "username": "MEIDAY_mise",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

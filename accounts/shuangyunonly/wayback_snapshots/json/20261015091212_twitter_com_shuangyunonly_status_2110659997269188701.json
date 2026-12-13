@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2110659997269188701",
+    "created_at": "2026-10-15T09:12:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T10:12:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110659997269188701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2096895137976864768",
+          "start": 3,
+          "username": "PuYmikuo3o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110659997269188701",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110323060633157824",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PuYmikuo3o: 人类相爱了千万年，也未曾发明一种能够彻底消解悲伤的方法。我们仍然只能笨拙地伸出双手，接住那些无法挽留的雨水。倘若你问我该怎样安放一个人的眼泪，我想，也许不必急着让它停止。就像大地从不责怪雨季漫长，河流也不因携带泥沙而失去奔向大海的资格。你可以在我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2110659997269188701",
+        "created_at": "2026-10-15T09:12:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T10:12:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110659997269188701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2096895137976864768",
+              "start": 3,
+              "username": "PuYmikuo3o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110659997269188701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110323060633157824",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PuYmikuo3o: 人类相爱了千万年，也未曾发明一种能够彻底消解悲伤的方法。我们仍然只能笨拙地伸出双手，接住那些无法挽留的雨水。倘若你问我该怎样安放一个人的眼泪，我想，也许不必急着让它停止。就像大地从不责怪雨季漫长，河流也不因携带泥沙而失去奔向大海的资格。你可以在我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096895137976864768",
+        "conversation_id": "2110323060633157824",
+        "created_at": "2026-10-14T10:53:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110323060633157824"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110323060633157824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "人类相爱了千万年，也未曾发明一种能够彻底消解悲伤的方法。我们仍然只能笨拙地伸出双手，接住那些无法挽留的雨水。倘若你问我该怎样安放一个人的眼泪，我想，也许不必急着让它停止。就像大地从不责怪雨季漫长，河流也不因携带泥沙而失去奔向大海的资格。你可以在我面前难过，可以暂时失去笑容，那么就让我陪你等待下一次天晴"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 4861,
+          "like_count": 263,
+          "quote_count": 3,
+          "reply_count": 7,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "人类相爱了千万年，也未曾发明一种能够彻底消解悲伤的方法。我们仍然只能笨拙地伸出双手，接住那些无法挽留的雨水。倘若你问我该怎样安放一个人的眼泪，我想，也许不必急着让它停止。就像大地从不责怪雨季漫长，河流也不因携带泥沙而失去奔向大海的资格。你可以在我面前难过，可以暂时失去笑容，那么就"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2110659997269188701",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100363968003084288/rWs_isY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 261,
+          "like_count": 17705,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 917
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T09:36:41.000Z",
+        "description": "爱只是爱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E3%85%87%E3%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E3%85%87%E3%84%B4%E3%85%871/pub",
+                "start": 0,
+                "url": "https://t.co/D1WGejvenA"
+              }
+            ]
+          }
+        },
+        "id": "2096895137976864768",
+        "is_identity_verified": false,
+        "location": "1亿光年之外",
+        "most_recent_tweet_id": "2110658481724486054",
+        "name": "PuYmiku",
+        "pinned_tweet_id": "2109677038806409362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096895137976864768/1789628980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100482070254600192/ppe5aDbc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 80,
+          "like_count": 3449,
+          "listed_count": 1,
+          "media_count": 105,
+          "tweet_count": 614
+        },
+        "url": "https://t.co/D1WGejvenA",
+        "username": "PuYmikuo3o",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2112237477125853580",
+    "created_at": "2026-10-19T17:40:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T18:40:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112237477125853580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2042276998668525573",
+          "start": 3,
+          "username": "IshikiFumei514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112237477125853580",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112196818041979266",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IshikiFumei514: 本人为地球人，热爱地球文化文明，绝无任何反人类倾向。本人承诺未向三体发送过地球的坐标，未向任何外星人、异次元文明、其他宇宙、平行宇宙透露过地球的信息。本人性别为男性，坚定支持男女平等，男女两字排序不分前后。本人用词较为网络通用口语，绝无任…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2112237477125853580",
+        "created_at": "2026-10-19T17:40:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T18:40:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112237477125853580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2042276998668525573",
+              "start": 3,
+              "username": "IshikiFumei514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112237477125853580",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112196818041979266",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IshikiFumei514: 本人为地球人，热爱地球文化文明，绝无任何反人类倾向。本人承诺未向三体发送过地球的坐标，未向任何外星人、异次元文明、其他宇宙、平行宇宙透露过地球的信息。本人性别为男性，坚定支持男女平等，男女两字排序不分前后。本人用词较为网络通用口语，绝无任…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2042276998668525573",
+        "conversation_id": "2112196818041979266",
+        "created_at": "2026-10-19T14:58:58.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:58:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112196818041979266"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112196818041979266",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 203,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "本人为地球人，热爱地球文化文明，绝无任何反人类倾向。本人承诺未向三体发送过地球的坐标，未向任何外星人、异次元文明、其他宇宙、平行宇宙透露过地球的信息。本人性别为男性，坚定支持男女平等，男女两字排序不分前后。本人用词较为网络通用口语，绝无任何恶意，绝无任何将严肃话题娱乐化的意图。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2112237477125853580",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100363968003084288/rWs_isY3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 263,
+          "like_count": 17801,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 936
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T16:22:54.000Z",
+        "description": "只是路边的小石子。成分：梗图转发/键政(站中间串两边)/音游(Arcara+Maimai+Chunithm)/友🏳️‍🌈🏳️‍⚧️/fumo爱好者/东方project信徒/亚文化爱好者 CN/EN/JP OK",
+        "id": "2042276998668525573",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2112196818041979266",
+        "name": "意識不明",
+        "pinned_tweet_id": "2078400387414200463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042276998668525573/1781975596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111546796942266368/cYr8fcW7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1171,
+          "following_count": 915,
+          "like_count": 17000,
+          "listed_count": 3,
+          "media_count": 638,
+          "tweet_count": 5452
+        },
+        "url": "",
+        "username": "IshikiFumei514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

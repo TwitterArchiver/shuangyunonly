@@ -1,0 +1,459 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120096455826579456",
+        "3_2120096455834968064",
+        "3_2120096455876837378",
+        "3_2120096455876902912"
+      ],
+      "media_source_tweet_id": [
+        "2120096460419256555",
+        "2120096460419256555",
+        "2120096460419256555",
+        "2120096460419256555"
+      ]
+    },
+    "author_id": "1690146503158108163",
+    "conversation_id": "2120452467255115946",
+    "created_at": "2026-11-11T09:43:58.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T10:43:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120452467255115946"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1395381444688572416",
+          "start": 3,
+          "username": "0__sho__2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2UtrfAd6Zz",
+          "end": 73,
+          "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+          "media_key": "3_2120096455826579456",
+          "start": 50,
+          "url": "https://t.co/2UtrfAd6Zz"
+        },
+        {
+          "display_url": "pic.x.com/2UtrfAd6Zz",
+          "end": 73,
+          "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+          "media_key": "3_2120096455834968064",
+          "start": 50,
+          "url": "https://t.co/2UtrfAd6Zz"
+        },
+        {
+          "display_url": "pic.x.com/2UtrfAd6Zz",
+          "end": 73,
+          "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+          "media_key": "3_2120096455876837378",
+          "start": 50,
+          "url": "https://t.co/2UtrfAd6Zz"
+        },
+        {
+          "display_url": "pic.x.com/2UtrfAd6Zz",
+          "end": 73,
+          "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+          "media_key": "3_2120096455876902912",
+          "start": 50,
+          "url": "https://t.co/2UtrfAd6Zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120452467255115946",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120096455826579456"
+      },
+      {
+        "media_key": "3_2120096455834968064"
+      },
+      {
+        "media_key": "3_2120096455876837378"
+      },
+      {
+        "media_key": "3_2120096455876902912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 166
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120096460419256555",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0__sho__2: 一生一本のレンズしか使えないなら、\n私は50mmの単焦点を残します。 https://t.co/2UtrfAd6Zz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120096455826579456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwYfmsboAAwxC4.jpg",
+        "width": 1938
+      },
+      {
+        "height": 1794,
+        "media_key": "3_2120096455834968064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwYfmuboAA-DED.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120096455876837378",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwYfm4agAICOus.jpg",
+        "width": 1366
+      },
+      {
+        "height": 1398,
+        "media_key": "3_2120096455876902912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwYfm4bgAAW9hV.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120096455826579456",
+            "3_2120096455834968064",
+            "3_2120096455876837378",
+            "3_2120096455876902912"
+          ],
+          "media_source_tweet_id": [
+            "2120096460419256555",
+            "2120096460419256555",
+            "2120096460419256555",
+            "2120096460419256555"
+          ]
+        },
+        "author_id": "1690146503158108163",
+        "conversation_id": "2120452467255115946",
+        "created_at": "2026-11-11T09:43:58.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:43:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120452467255115946"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1395381444688572416",
+              "start": 3,
+              "username": "0__sho__2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 73,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455826579456",
+              "start": 50,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 73,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455834968064",
+              "start": 50,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 73,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455876837378",
+              "start": 50,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 73,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455876902912",
+              "start": 50,
+              "url": "https://t.co/2UtrfAd6Zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120452467255115946",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120096455826579456"
+          },
+          {
+            "media_key": "3_2120096455834968064"
+          },
+          {
+            "media_key": "3_2120096455876837378"
+          },
+          {
+            "media_key": "3_2120096455876902912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 166
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120096460419256555",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0__sho__2: 一生一本のレンズしか使えないなら、\n私は50mmの単焦点を残します。 https://t.co/2UtrfAd6Zz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120096455826579456",
+            "3_2120096455834968064",
+            "3_2120096455876837378",
+            "3_2120096455876902912"
+          ]
+        },
+        "author_id": "1395381444688572416",
+        "conversation_id": "2120096460419256555",
+        "created_at": "2026-11-10T10:09:20.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120096460419256555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 58,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455826579456",
+              "start": 35,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 58,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455834968064",
+              "start": 35,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 58,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455876837378",
+              "start": 35,
+              "url": "https://t.co/2UtrfAd6Zz"
+            },
+            {
+              "display_url": "pic.x.com/2UtrfAd6Zz",
+              "end": 58,
+              "expanded_url": "https://x.com/0__sho__2/status/2120096460419256555/photo/1",
+              "media_key": "3_2120096455876902912",
+              "start": 35,
+              "url": "https://t.co/2UtrfAd6Zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120096460419256555",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120096455826579456"
+          },
+          {
+            "media_key": "3_2120096455834968064"
+          },
+          {
+            "media_key": "3_2120096455876837378"
+          },
+          {
+            "media_key": "3_2120096455876902912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 60714,
+          "like_count": 2656,
+          "quote_count": 15,
+          "reply_count": 12,
+          "retweet_count": 166
+        },
+        "reply_settings": "everyone",
+        "text": "一生一本のレンズしか使えないなら、\n私は50mmの単焦点を残します。 https://t.co/2UtrfAd6Zz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2120452467255115946",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112957496503803904/p4NLYqu8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 262,
+          "like_count": 18454,
+          "listed_count": 0,
+          "media_count": 152,
+          "tweet_count": 990
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-20T14:10:44.000Z",
+        "description": "日常と風景の記録。\nnote毎日更新https://t.co/wwYGxuQVEZ｜\nオンラインサロン運営https://t.co/3wbFrUUbRb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "note.com/shocamerablog",
+                "end": 41,
+                "expanded_url": "https://note.com/shocamerablog",
+                "start": 18,
+                "url": "https://t.co/wwYGxuQVEZ"
+              },
+              {
+                "display_url": "community.camp-fire.jp/projects/view/…",
+                "end": 76,
+                "expanded_url": "https://community.camp-fire.jp/projects/view/761076",
+                "start": 53,
+                "url": "https://t.co/3wbFrUUbRb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/0_sho_photogra…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/0_sho_photography_2",
+                "start": 0,
+                "url": "https://t.co/l0tnOE5tlv"
+              }
+            ]
+          }
+        },
+        "id": "1395381444688572416",
+        "is_identity_verified": false,
+        "location": "日本 静岡",
+        "most_recent_tweet_id": "2120351983794373118",
+        "name": "sho",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1395381444688572416/1753800816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950207696680210434/d_ZgwVjN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2871,
+          "following_count": 59,
+          "like_count": 921,
+          "listed_count": 29,
+          "media_count": 184,
+          "tweet_count": 340
+        },
+        "url": "https://t.co/l0tnOE5tlv",
+        "username": "0__sho__2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

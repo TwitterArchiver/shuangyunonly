@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2116738096419266908",
+    "created_at": "2026-11-01T19:56:20.000Z",
+    "display_text_range": [
+      41,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T20:56:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116982693615534226"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2094779198237995009",
+          "start": 0,
+          "username": "chamishh2"
+        },
+        {
+          "end": 24,
+          "id": "1519649212736049152",
+          "start": 11,
+          "username": "Mark67358226"
+        },
+        {
+          "end": 40,
+          "id": "1688792465292374016",
+          "start": 25,
+          "username": "unitedly_37400"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116982693615534226",
+    "in_reply_to_user_id": "2094779198237995009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116858471144653291",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chamishh2 @Mark67358226 @unitedly_37400 外面是一层糖衣来着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2116738096419266908",
+        "created_at": "2026-11-01T19:56:20.000Z",
+        "display_text_range": [
+          41,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116982693615534226"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2094779198237995009",
+              "start": 0,
+              "username": "chamishh2"
+            },
+            {
+              "end": 24,
+              "id": "1519649212736049152",
+              "start": 11,
+              "username": "Mark67358226"
+            },
+            {
+              "end": 40,
+              "id": "1688792465292374016",
+              "start": 25,
+              "username": "unitedly_37400"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116982693615534226",
+        "in_reply_to_user_id": "2094779198237995009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116858471144653291",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chamishh2 @Mark67358226 @unitedly_37400 外面是一层糖衣来着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094779198237995009",
+        "conversation_id": "2116738096419266908",
+        "created_at": "2026-11-01T11:42:43.000Z",
+        "display_text_range": [
+          30,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:42:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116858471144653291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1519649212736049152",
+              "start": 0,
+              "username": "Mark67358226"
+            },
+            {
+              "end": 29,
+              "id": "1688792465292374016",
+              "start": 14,
+              "username": "unitedly_37400"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116858471144653291",
+        "in_reply_to_user_id": "1519649212736049152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116746908341551429",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mark67358226 @unitedly_37400 真是甜的啊…我一直以为只是这么称呼（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2116982693615534226",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112957496503803904/p4NLYqu8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 265,
+          "like_count": 18155,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 967
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T13:27:34.000Z",
+        "description": "09 半休学 不鉴证 友🏳️‍🌈🏳️‍⚧️\n重度游戏玩家(端游:CS2 塔2 MHWI等|主机:野炊 王泪|移动端:arcaea) 欢迎同好交流😋 \n重焦重抑，不善言辞精神状态不稳定容易内耗🥺\n想当个好人，希望善意能传递下去❤\n还是想多交点朋友谢谢喵🥰\n已转生(原号:@chamishh)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 143,
+                "start": 134,
+                "username": "chamishh"
+              }
+            ]
+          }
+        },
+        "id": "2094779198237995009",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116858471144653291",
+        "name": "chamishh",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094779198237995009/1791477718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094779519551119360/JLInATuo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 29,
+          "like_count": 296,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "chamishh2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T12:06:42.000Z",
+        "description": "生產日期：2010.9.6 | 180cm 56kg |北京昌平🇨🇳|主要繁體🇹🇼|含糖mtx🍥|淺涉日朝琉語 | LGBT友好 |留長髮中| 喜歡漢服、寫字、漢字文化圈喵。歡迎諸君找我聊天口牙。永遠最好的哥哥/戀人：@Mak1287267 永遠愛你喵🥹\n非常玻璃心。致歉。缺點易怒自戀傲慢NPD",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 109,
+                "username": "Mak1287267"
+              }
+            ]
+          }
+        },
+        "id": "1519649212736049152",
+        "is_identity_verified": false,
+        "location": "琉球國首里城",
+        "most_recent_tweet_id": "2115805526898639206",
+        "name": "Lhn002",
+        "pinned_tweet_id": "2070101728381591818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519649212736049152/1784974138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020892688674103296/MTlilAxM_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1871,
+          "following_count": 2245,
+          "like_count": 68209,
+          "listed_count": 5,
+          "media_count": 927,
+          "tweet_count": 13852
+        },
+        "url": "",
+        "username": "Mark67358226",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-08T06:01:32.000Z",
+        "description": "念作なかい つるみ😼称呼我鹤宝就好😋｜大阪人🥰｜现在的名字不像假账号了👊｜🇯🇵🏳️‍⚧️｜微查成分回fo(真的很微啦拜托fo我嘛)🥺｜防失联@tsurumi_37400 （会回！）｜魔裁/Mu/Go/F1🆑/MC/天际线｜最好的伙伴 @tomo9487｜bsky同名同ID｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 70,
+                "username": "tsurumi_37400"
+              },
+              {
+                "end": 126,
+                "start": 117,
+                "username": "tomo9487"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/dQw4w9WgXcQ?si…",
+                "end": 23,
+                "expanded_url": "https://youtu.be/dQw4w9WgXcQ?si=o_5SCtHE-hZNEHsw",
+                "start": 0,
+                "url": "https://t.co/BKC1Hgo8gG"
+              }
+            ]
+          }
+        },
+        "id": "1688792465292374016",
+        "is_identity_verified": false,
+        "location": "天神橋筋六丁目",
+        "most_recent_tweet_id": "2116913042470613441",
+        "name": "中井鶴見",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688792465292374016/1790266900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060737570250891264/5ckknA3g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 685,
+          "following_count": 728,
+          "like_count": 96307,
+          "listed_count": 2,
+          "media_count": 473,
+          "tweet_count": 4983
+        },
+        "url": "https://t.co/BKC1Hgo8gG",
+        "username": "unitedly_37400",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2123442128869273983",
+    "created_at": "2026-11-19T16:39:40.000Z",
+    "display_text_range": [
+      7,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T17:39:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123456184326013110"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2059342455376678912",
+          "start": 0,
+          "username": "fmf5y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123456184326013110",
+    "in_reply_to_user_id": "2059342455376678912",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123442128869273983",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fmf5y ？！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2123442128869273983",
+        "created_at": "2026-11-19T16:39:40.000Z",
+        "display_text_range": [
+          7,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123456184326013110"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2059342455376678912",
+              "start": 0,
+              "username": "fmf5y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123456184326013110",
+        "in_reply_to_user_id": "2059342455376678912",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123442128869273983",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fmf5y ？！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059342455376678912",
+        "conversation_id": "2123442128869273983",
+        "created_at": "2026-11-19T15:43:49.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:43:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123442128869273983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Mis_Siah☠'s Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1EmbM…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1EmbMQkZemjqba",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2123442131004227584/Wk-kE4mg?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123442131004227584/Wk-kE4mg?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 你是准备吗 / X",
+              "unwound_url": "https://x.com/i/spaces/1EmbMQkZemjqba",
+              "url": "https://t.co/pIwffX4Oa0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123442128869273983",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 296,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/pIwffX4Oa0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2123456184326013110",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120751511160655872/3rrUyGz-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 263,
+          "like_count": 18819,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1019
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T18:36:25.000Z",
+        "description": "往复不息，方为回响\n这里是教主sama，尝试淡推中……\n前世@mzmorz8964\n未来的依存性证明@yuu00u00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 30,
+                "username": "mzmorz8964"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "yuu00u00"
+              }
+            ]
+          }
+        },
+        "id": "2059342455376678912",
+        "is_identity_verified": false,
+        "location": "終ノ空",
+        "most_recent_tweet_id": "2123455362951152092",
+        "name": "Mis_Siah☠",
+        "pinned_tweet_id": "2122357451542737257",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059342455376678912/1788090019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122992769979629568/LYmMMKJq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 145,
+          "following_count": 132,
+          "like_count": 261,
+          "listed_count": 3,
+          "media_count": 22,
+          "tweet_count": 86
+        },
+        "url": "",
+        "username": "fmf5y",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1690146503158108163",
+    "conversation_id": "2125754810993709343",
+    "created_at": "2026-11-26T00:53:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T01:53:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125754810993709343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2098600331265683456",
+          "start": 3,
+          "username": "_digitalward"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125754810993709343",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125680399267623144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_digitalward: —————— LOG START ——————\n\n╭──────── ໒꒱ ────────╮\n　　                      電子療養室.exe\n　　                  MIZUIRO SYSTEM\n╰───…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2125675054973513728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz-a8AAQXBo.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2125675054960881664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz7aMAAmnRP.jpg",
+        "width": 1448
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2125675054944120832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz3acAAEIdT.jpg",
+        "width": 1448
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2125675054956679168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz6aEAAXBeG.jpg",
+        "width": 1448
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2125675054944186368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz3bcAA1_Rf.jpg",
+        "width": 1448
+      },
+      {
+        "height": 3353,
+        "media_key": "3_2125675054952538112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qMz5a4AAdJLe.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690146503158108163",
+        "conversation_id": "2125754810993709343",
+        "created_at": "2026-11-26T00:53:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T01:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125754810993709343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2098600331265683456",
+              "start": 3,
+              "username": "_digitalward"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125754810993709343",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125680399267623144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_digitalward: —————— LOG START ——————\n\n╭──────── ໒꒱ ────────╮\n　　                      電子療養室.exe\n　　                  MIZUIRO SYSTEM\n╰───…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125675054973513728",
+            "3_2125675054960881664",
+            "3_2125675054944120832",
+            "3_2125675054956679168",
+            "3_2125675054944186368",
+            "3_2125675054952538112"
+          ]
+        },
+        "author_id": "2098600331265683456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125680399267623144",
+        "created_at": "2026-11-25T19:57:55.000Z",
+        "display_text_range": [
+          0,
+          207
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:36:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125675076402258047",
+          "2125680399267623144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/1",
+              "media_key": "3_2125675054973513728",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            },
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/2",
+              "media_key": "3_2125675054960881664",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            },
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/3",
+              "media_key": "3_2125675054944120832",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            },
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/4",
+              "media_key": "3_2125675054956679168",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            },
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/5",
+              "media_key": "3_2125675054944186368",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            },
+            {
+              "display_url": "pic.x.com/EOHTKrFgds",
+              "end": 231,
+              "expanded_url": "https://x.com/_digitalward/status/2125680399267623144/photo/6",
+              "media_key": "3_2125675054952538112",
+              "start": 208,
+              "url": "https://t.co/EOHTKrFgds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125680399267623144",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125675054973513728"
+          },
+          {
+            "media_key": "3_2125675054960881664"
+          },
+          {
+            "media_key": "3_2125675054944120832"
+          },
+          {
+            "media_key": "3_2125675054956679168"
+          },
+          {
+            "media_key": "3_2125675054944186368"
+          },
+          {
+            "media_key": "3_2125675054952538112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "—————— LOG START ——————\n\n╭──────── ໒꒱ ────────╮\n　　                      電子療養室.exe\n　　                  MIZUIRO SYSTEM\n╰──────── ✚ ────────╯\n我叫 ロプ  | 20↑ | INFP | CN/EN/JP/KR\n生日在 01.02 |  电子世界的一只无机体\n\nʚɞ我的 TAG：\n水色界隈・医療系・病院系・天使界隈\n地雷系・量産型・病みかわいい・Y2K\n梦核・怪核・無機質M・透明感・儚さ\n\nʚɞ我感兴趣的：\n水色系 / 医療系 / 可爱的一切 / 游戏 / 插画 \n音乐 / Live2D / 轻小说创作 / 旅行 / 同人漫画\n\n欢迎拥有相同美学频率的个体接入。\n同じ世界観の方と繋がりたいです。♡\n\nʚɞ除系统日常维护外，持续在线。\n\n读取完毕 ▒▒▒▒▒▒▒▒▒▒ 100%\n╭──────── ໒꒱ ────────╮\n            这里是互联网深处的电子疗养室\n        用于存放淡蓝色的记忆与可爱的事物\n                淡い電子世界に生息中… ໒꒱\n╰──────── ✚ ────────╯\n\n—————— LOG ENDED ——————\n\n*详细的爱好和兴趣可以在第一章图片中查看\n\n*关于 OC 的设定在后面的几张图片（AI 绘制）\n               ↑ 准确来说其中一个水色宝宝的 paro\n\n*这个 OC 的原设定图在最后一张图片"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "—————— LOG START ——————\n\n╭──────── ໒꒱ ────────╮\n　　                      電子療養室.exe\n　　                  MIZUIRO SYSTEM\n╰──────── ✚ ────────╯\n我叫 ロプ  | 20↑ | INFP | CN/EN/JP/KR\n生日在 01.02 |  电子世界的一只无机体\n\nʚɞ我的 TAG： https://t.co/EOHTKrFgds"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T23:41:54.000Z",
+        "description": "Falling",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuangyunmiaom…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuangyunmiaomiao",
+                "start": 0,
+                "url": "https://t.co/F72A5J9YDQ"
+              }
+            ]
+          }
+        },
+        "id": "1690146503158108163",
+        "is_identity_verified": false,
+        "location": "不断远去",
+        "most_recent_tweet_id": "2125754810993709343",
+        "name": "双允喵☄️",
+        "pinned_tweet_id": "2104247136003203532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690146503158108163/1780428763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120751511160655872/3rrUyGz-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 263,
+          "like_count": 18884,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1025
+        },
+        "url": "https://t.co/F72A5J9YDQ",
+        "username": "shuangyunonly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T02:32:34.000Z",
+        "description": "✚ ID | 電子療養室 ໒꒱\n医療系 X 天使界隈 X 電子天使\nY2K・無機質・夢核・儚さ\n旅行 | EDM | 音ゲー | 創作 | 日常\n淡い電子世界で生息中… よろしく...",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "SystemOnline.IO",
+                "end": 23,
+                "expanded_url": "http://SystemOnline.IO",
+                "start": 0,
+                "url": "https://t.co/rx3yMkuwCK"
+              }
+            ]
+          }
+        },
+        "id": "2098600331265683456",
+        "is_identity_verified": false,
+        "location": "透明な記憶を保存する場所。",
+        "most_recent_tweet_id": "2125688912920379834",
+        "name": "電子療養室 ໒꒱",
+        "pinned_tweet_id": "2125680399267623144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098600331265683456/1795636779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125665056746811392/wcqoNomK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 123,
+          "following_count": 152,
+          "like_count": 113,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 289
+        },
+        "url": "https://t.co/rx3yMkuwCK",
+        "username": "_digitalward",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
